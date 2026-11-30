@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Elite",
-  "version": "1.0.9",
-  "githubSource": "v1.0.9",
+  "version": "1.0.10",
+  "githubSource": "v1.0.10",
   "zipPrefix": "Elite-",
   "port": 8142,
   "packageChanges": false,
