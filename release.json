@@ -1,35 +1,35 @@
-﻿{
-    "schemaVersion":  1,
-    "project":  "Elite",
-    "version":  "1.0.1",
-    "githubSource":  "v1.0.1",
-    "zipPrefix":  "Elite-",
-    "port":  8142,
-    "packageChanges":  false,
-    "commit":  "Release Elite v1.0.1",
-    "i18n":  {
-                 "enabled":  false,
-                 "folder":  "src/i18n",
-                 "masterLanguage":  "en-GB",
-                 "defaultLanguage":  "en-GB",
-                 "languages":  [
-                                   "en-GB"
-                               ]
-             },
-    "app":  {
-                "exclude":  [
-                                "original/*",
-                                "database/*",
-                                "reports/*",
-                                "backups/*",
-                                "evidence/*",
-                                "private/*",
-                                "secrets/*",
-                                "*.sh",
-                                "*.nginx",
-                                "*.env",
-                                "*.key",
-                                "*.pem"
-                            ]
-            }
+{
+  "schemaVersion": 1,
+  "project": "Elite",
+  "version": "1.0.2",
+  "githubSource": "v1.0.2",
+  "zipPrefix": "Elite-",
+  "port": 8142,
+  "packageChanges": false,
+  "commit": "Release Elite v1.0.1",
+  "i18n": {
+    "enabled": false,
+    "folder": "src/i18n",
+    "masterLanguage": "en-GB",
+    "defaultLanguage": "en-GB",
+    "languages": [
+      "en-GB"
+    ]
+  },
+  "app": {
+    "exclude": [
+      "original/*",
+      "database/*",
+      "reports/*",
+      "backups/*",
+      "evidence/*",
+      "private/*",
+      "secrets/*",
+      "*.sh",
+      "*.nginx",
+      "*.env",
+      "*.key",
+      "*.pem"
+    ]
+  }
 }

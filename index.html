@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Elite Workshop</title>
+<meta name="theme-color" content="#262633"><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+
+
+<link rel="stylesheet" href="styles.css">
+<script>
+// Phones in "Desktop site" mode ignore the mobile layout and draw the page at desktop width, so everything looks tiny.
+// Spot that (a touch screen whose real width is phone sized but the page is much wider) and scale the page back up.
+(function () { try {
+  var sw = Math.min(screen.width, screen.height), iw = window.innerWidth;
+  if (('ontouchstart' in window || navigator.maxTouchPoints > 0) && sw < 600 && iw > sw * 1.3) document.documentElement.style.zoom = (iw / sw * 1.12).toFixed(3);
+} catch (e) {} })();
+</script>
+</head><body>
+<!-- Netlify Forms: lets Netlify email each order, as the old Elite Orders app did -->
+<form hidden method='post' name='order'><input type='hidden' name='form-name' value='order' /><input name="subject"><input name="job"><input name="requested_by"><input name="needed_by"><textarea name="order_list"></textarea><textarea name="already_have"></textarea><textarea name="notes"></textarea><input name="bot-field"></form>
+<header class="top"><img src="logo.png" alt="Elite Bespoke Interiors"><button id="who" class="who" hidden></button></header>
+<main id="view" aria-live="polite"><p class="muted pad">Loading…</p></main>
+<nav class="tabs" id="tabs" hidden></nav>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="config.js"></script><script src="data.js"></script><script src="app.js"></script>
+</body></html>
+
