@@ -6,6 +6,7 @@
 
 | Version | Type | Notes |
 |---------|------|-------|
+| v1.2.2 | Package | Released from imported Change Package. |
 | v1.2.1 | Package | Released from imported Change Package. |
 | v1.1.6 | Package | Released from imported Change Package. |
 | v1.1.1 | Package | Released from imported Change Package. |
