@@ -1,7 +1,7 @@
 {
   "version": "1.2.2",
   "tag": "v1.2.2",
-  "commit": "",
-  "builtUtc": "",
-  "notes": "Build information will be completed after the content commit."
+  "commit": "5632a0818971f73095001e096c657597f3fb9118",
+  "builtUtc": "2026-12-04T15:57:42.5054225Z",
+  "notes": "Build metadata recorded by ProjectRelease.ps1."
 }
